@@ -5,9 +5,10 @@ Single‑screen app that fetches a random image from the API and displays it cen
 ## Demo 🎥
 
 <p align="center">
-  <a href="https://github.com/GianlucaP17/Random-Image/blob/main/Simulator%20Screen%20Recording%20-%20iPhone%2016%20Pro%20-%202025-10-08%20at%2015.44.43.mov">
-    <img src="https://github.com/GianlucaP17/Random-Image/blob/main/preview.png" width="300" alt="App demo video">
-  </a>
+  <img 
+    src="https://github.com/GianlucaP17/Random-Image/blob/main/Simulator%20Screen%20Recording%20-%20iPhone%2016%20Pro%20-%202025-10-08%20at%2015.44.43.gif" 
+    width="320" 
+    alt="Random Image App Demo">
 </p>
 
 ---

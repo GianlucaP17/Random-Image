@@ -2,6 +2,14 @@
 
 Single‑screen app that fetches a random image from the API and displays it centered as a square. The background color smoothly adapts to the image’s dominant color. A button loads another image. The implementation is deliberately **senior‑grade** and demonstrates **Clean Architecture**, **SOLID**, explicit error handling, and testability.
 
+<p align="center">
+  <video src="https://github.com/GianlucaP17/Random-Image/blob/main/Simulator%20Screen%20Recording%20-%20iPhone%2016%20Pro%20-%202025-10-08%20at%2015.44.43.mov" 
+         controls 
+         width="320">
+    Your browser does not support the video tag.
+  </video>
+</p>
+
 ---
 
 ## TL;DR — Running It
